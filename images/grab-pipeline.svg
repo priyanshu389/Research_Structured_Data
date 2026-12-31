@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" font-family="Helvetica,Arial,sans-serif"><title>Tables go to the LLM twice: as soft tokens from a graph, and as plain text</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs><rect width="960" height="410" rx="12" fill="#ffffff"/><text x="480" y="34" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="middle">GRAB pipeline</text>
+<rect x="30" y="170" width="120" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="90.0" y="196" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Tables</text>
+<text x="90.0" y="216" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">Shop, Tx</text>
+<rect x="200" y="80" width="150" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="275.0" y="106" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">1. Constructor</text>
+<text x="275.0" y="126" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">builds the graph</text>
+<rect x="400" y="80" width="150" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="475.0" y="106" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">2. Graph encoder</text>
+<text x="475.0" y="126" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">nodes share info</text>
+<rect x="600" y="80" width="150" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="675.0" y="106" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">3. Latent bridge</text>
+<text x="675.0" y="126" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">graph to K tokens</text>
+<rect x="200" y="170" width="350" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="375.0" y="196" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Table text</text>
+<text x="375.0" y="216" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">keeps the exact cell values</text>
+<rect x="400" y="280" width="150" height="60" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="475.0" y="306" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Question</text>
+<text x="475.0" y="326" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">in plain language</text>
+<rect x="800" y="170" width="120" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="860.0" y="196" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">4. LLM</text>
+<text x="860.0" y="216" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">frozen</text>
+<rect x="800" y="280" width="120" height="60" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="860.0" y="306" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Answer</text>
+<text x="860.0" y="326" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">London</text>
+<path d="M150 190H175V110H198" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M150 200H198" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M350 110H398" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M550 110H598" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M750 110H860V168" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M550 200H798" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M550 300H675V142" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M550 320H740V218H798" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M860 230V278" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="805" y="98" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">soft tokens</text>
+<rect x="200" y="372" width="16" height="16" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="224" y="385" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">trained (about 91M parameters)</text>
+<rect x="450" y="372" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="474" y="385" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">frozen LLM</text>
+<rect x="570" y="372" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="594" y="385" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">fixed step or input</text></svg>

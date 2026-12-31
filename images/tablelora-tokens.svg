@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" width="960" height="402" role="img" font-family="Helvetica,Arial,sans-serif"><title>A table serialized with TAB, ROW and CELL tokens, each token carrying a row ID and column ID</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs><rect width="960" height="402" rx="12" fill="#ffffff"/><text x="480" y="34" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="middle">From table to tokens with positions</text>
+<rect x="370" y="84" width="110" height="44" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="425" y="112" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Name</text>
+<rect x="480" y="84" width="110" height="44" rx="0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="535" y="112" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Age</text>
+<text x="358" y="112" font-size="13" fill="#475569" font-weight="normal" text-anchor="end">row 1</text>
+<rect x="370" y="128" width="110" height="44" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="425" y="156" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Asha</text>
+<rect x="480" y="128" width="110" height="44" rx="0" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="535" y="156" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">21</text>
+<text x="358" y="156" font-size="13" fill="#475569" font-weight="normal" text-anchor="end">row 2</text>
+<text x="425" y="74" font-size="13" fill="#475569" font-weight="normal" text-anchor="middle">col 1</text>
+<text x="535" y="74" font-size="13" fill="#475569" font-weight="normal" text-anchor="middle">col 2</text>
+<path d="M480 178V218" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="494" y="203" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">serialize</text>
+<text x="84" y="250" font-size="13" fill="#475569" font-weight="bold" text-anchor="end">Token</text>
+<text x="84" y="296" font-size="13" fill="#475569" font-weight="bold" text-anchor="end">Row ID</text>
+<text x="84" y="332" font-size="13" fill="#475569" font-weight="bold" text-anchor="end">Col ID</text>
+<rect x="96" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="128" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[TAB]</text>
+<rect x="96" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="128" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">0</text>
+<rect x="96" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="128" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">0</text>
+<rect x="166" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="198" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[ROW]</text>
+<rect x="166" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="198" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="166" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="198" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">0</text>
+<rect x="236" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="268" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[CELL]</text>
+<rect x="236" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="268" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="236" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="268" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="306" y="228" width="64" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="338" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">Name</text>
+<rect x="306" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="338" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="306" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="338" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="376" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="408" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[CELL]</text>
+<rect x="376" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="408" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="376" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="408" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="446" y="228" width="64" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="478" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">Age</text>
+<rect x="446" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="478" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="446" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="478" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="516" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="548" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[ROW]</text>
+<rect x="516" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="548" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="516" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="548" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">0</text>
+<rect x="586" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="618" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[CELL]</text>
+<rect x="586" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="618" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="586" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="618" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="656" y="228" width="64" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="688" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">Asha</text>
+<rect x="656" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="688" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="656" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="688" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">1</text>
+<rect x="726" y="228" width="64" height="36" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="758" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">[CELL]</text>
+<rect x="726" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="758" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="726" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="758" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="796" y="228" width="64" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="828" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">21</text>
+<rect x="796" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="828" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="796" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="828" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">2</text>
+<rect x="866" y="228" width="64" height="36" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="898" y="251" font-size="13" fill="#1f2937" font-weight="bold" text-anchor="middle">question</text>
+<rect x="866" y="276" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="898" y="296" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">0</text>
+<rect x="866" y="312" width="64" height="30" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="898" y="332" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="middle">0</text>
+<rect x="170" y="366" width="16" height="16" rx="3" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="194" y="379" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">special token</text>
+<rect x="330" y="366" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="354" y="379" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">header cell</text>
+<rect x="480" y="366" width="16" height="16" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="504" y="379" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">data cell</text>
+<rect x="620" y="366" width="16" height="16" rx="3" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="644" y="379" font-size="13" fill="#475569" font-weight="normal" text-anchor="start">text outside table (0, 0)</text></svg>

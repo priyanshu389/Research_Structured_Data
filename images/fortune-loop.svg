@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" font-family="Helvetica,Arial,sans-serif"><title>The LLM writes a formula, a spreadsheet engine runs it, and the reward updates the LLM</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs><rect width="960" height="310" rx="12" fill="#ffffff"/><text x="480" y="34" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="middle">Fortune: write a formula, run it, learn from the result</text>
+<rect x="30" y="100" width="140" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="100.0" y="126" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Table + question</text>
+<text x="100.0" y="146" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">total of A1 to A10?</text>
+<rect x="220" y="100" width="130" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="285.0" y="126" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">LLM</text>
+<text x="285.0" y="146" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">thinks step by step</text>
+<rect x="400" y="100" width="160" height="60" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="480.0" y="126" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Formula</text>
+<text x="480.0" y="146" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">=SUM(A1:A10)</text>
+<rect x="610" y="100" width="150" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="685.0" y="126" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Spreadsheet engine</text>
+<text x="685.0" y="146" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">does the maths</text>
+<rect x="810" y="100" width="120" height="60" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="870.0" y="126" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Answer</text>
+<text x="870.0" y="146" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">compared to truth</text>
+<rect x="400" y="220" width="360" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="580.0" y="246" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Reward</text>
+<text x="580.0" y="266" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">1 = correct  |  0.2 = runs but wrong  |  0 = does not run</text>
+<path d="M170 130H218" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M350 130H398" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M560 130H608" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M760 130H808" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M870 160V250H762" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M400 250H285V162" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="300" y="240" font-size="12" fill="#475569" font-weight="normal" text-anchor="start">update the LLM</text></svg>

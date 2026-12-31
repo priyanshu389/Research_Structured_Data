@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" font-family="Helvetica,Arial,sans-serif"><title>Rows, values and columns as graph nodes. London connects row R3 in Shop to row R6 in Tx</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs><rect width="960" height="520" rx="12" fill="#ffffff"/><text x="480" y="34" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="middle">Two tables become one graph</text>
+<text x="150" y="68" font-size="14" fill="#475569" font-weight="bold" text-anchor="middle">Row nodes</text>
+<text x="480" y="68" font-size="14" fill="#475569" font-weight="bold" text-anchor="middle">Value nodes</text>
+<text x="810" y="68" font-size="14" fill="#475569" font-weight="bold" text-anchor="middle">Column nodes</text>
+<path d="M210 114L420 163" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 114L420 271" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 172L420 109" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 172L420 217" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 308L420 271" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 308L420 379" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 366L420 271" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 366L420 379" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M210 230L420 163" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M210 230L420 325" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M210 424L420 325" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M210 424L420 433" stroke="#ea580c" stroke-width="3.5"/>
+<path d="M540 109L750 136" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M540 163L750 136" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M540 217L750 271" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M540 271L750 271" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M540 325L750 271" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M540 379L750 406" stroke="#94a3b8" stroke-width="1.5"/>
+<path d="M540 433L750 406" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="90" y="95" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150" y="120" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">R1 (Shop)</text>
+<rect x="90" y="153" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150" y="178" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">R2 (Shop)</text>
+<rect x="90" y="211" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150" y="236" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">R3 (Shop)</text>
+<rect x="90" y="289" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150" y="314" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">R4 (Tx)</text>
+<rect x="90" y="347" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150" y="372" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">R5 (Tx)</text>
+<rect x="90" y="405" width="120" height="38" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="150" y="430" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">R6 (Tx)</text>
+<rect x="420" y="90" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="115" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">SW</text>
+<rect x="420" y="144" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="169" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">HW</text>
+<rect x="420" y="198" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="223" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Nice</text>
+<rect x="420" y="252" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="277" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Rome</text>
+<rect x="420" y="306" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="331" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">London</text>
+<rect x="420" y="360" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="385" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Sales: low</text>
+<rect x="420" y="414" width="120" height="38" rx="19" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="480" y="439" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Sales: high</text>
+<rect x="750" y="117" width="120" height="38" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="810" y="142" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Dept</text>
+<rect x="750" y="252" width="120" height="38" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="810" y="277" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">City</text>
+<rect x="750" y="387" width="120" height="38" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="810" y="412" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="middle">Sales</text>
+<text x="810" y="308" font-size="12" fill="#475569" font-weight="normal" text-anchor="middle">shared by both tables</text>
+<path d="M250 494L290 494" stroke="#ea580c" stroke-width="3.5"/>
+<text x="302" y="499" font-size="14" fill="#1f2937" font-weight="normal" text-anchor="start">London links R3 (HW) in Shop to R6 (high sales) in Tx</text></svg>
